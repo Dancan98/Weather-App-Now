@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather-Now App</title>
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Segoe UI', sans-serif;
+      background: linear-gradient(to right, #74ebd5, #acb6e5);
+      color: #333;
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+    }
+
+    header {
+      text-align: center;
+      margin: 40px 0 20px;
+    }
+
+    header h1 {
+      font-size: 2.5em;
+      color: #fff;
+    }
+
+    .weather-container {
+      background: rgba(255, 255, 255, 0.9);
+      padding: 30px;
+      border-radius: 10px;
+      box-shadow: 0 0 15px rgba(0,0,0,0.1);
+      text-align: center;
+      max-width: 400px;
+      width: 90%;
+    }
+
+    .search-box {
+      margin-bottom: 20px;
+    }
+
+    .search-box input {
+      width: 80%;
+      padding: 10px;
+      font-size: 1em;
+      border: none;
+      border-radius: 5px;
+      outline: none;
+    }
+
+    .weather-data h2 {
+      margin-bottom: 10px;
+    }
+
+    .weather-info {
+      font-size: 1.2em;
+      line-height: 1.6;
+    }
+
+    footer {
+      margin-top: auto;
+      padding: 20px;
+      text-align: center;
+      color: #fff;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>🌤️ Weather-Now</h1>
+    <p>Real-Time Weather App</p>
+  </header>
+
+  <div class="weather-container">
+    <div class="search-box">
+      <input type="text" id="cityInput" placeholder="Enter city name..." />
+    </div>
+
+    <div class="weather-data">
+      <h2 id="cityName">--</h2>
+      <div class="weather-info">
+        <p>🌡️ Temperature: <span id="temp">--</span> °C</p>
+        <p>💧 Humidity: <span id="humidity">--</span> %</p>
+        <p>🌬️ Wind: <span id="wind">--</span> km/h</p>
+        <p>☁️ Condition: <span id="condition">--</span></p>
+      </div>
+    </div>
+  </div>
+
+  <footer>
+    <p>&copy; 2025 Weather-Now | Powered by OpenWeather API</p>
+  </footer>
+
+</body>
+</html>
+
